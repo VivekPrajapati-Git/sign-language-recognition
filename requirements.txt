@@ -1,0 +1,6 @@
+tensorflow
+mediapipe
+pandas
+numpy
+open-cv
+scikit-learn
